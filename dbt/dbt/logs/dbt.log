@@ -1,0 +1,16 @@
+==================== 2026-12-16T14:35:50.350062Z | 01a27f47-eeb9-7400-8341-28f6c65bdc81 ====================
+14:35:50.350256 [info ]: dbt-fusion 2.0.0-preview.210
+14:35:50.350744 [info ]: Started loading project
+14:35:50.352526 [info ]: Finished loading project [  0.00s]
+14:35:50.352697 [error]: [IoError (dbt1001)]: Cannot open file C:\Users\rohan.modak\sfguide-coco\dbt\dbt\dbt_project.yml: Failed to open file: C:\Users\rohan.modak\sfguide-coco\dbt\dbt\dbt_project.yml: The system cannot find the file specified. (os error 2): The system cannot find the file specified. (os error 2)
+14:35:53.108897 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' with 1 error [2.8s]
+==================== 2026-12-16T14:40:28.669810Z | 01a27f4c-2df0-7a92-b2f7-a32635273b97 ====================
+14:40:28.670010 [info ]: dbt-fusion 2.0.0-preview.210
+14:40:28.671056 [info ]: Started loading project
+14:40:28.673951 [info ]: Finished loading project [  0.00s]
+14:40:28.674175 [error]: [IoError (dbt1001)]: Cannot open file C:\Users\rohan.modak\sfguide-coco\dbt\dbt\dbt_project.yml: Failed to open file: C:\Users\rohan.modak\sfguide-coco\dbt\dbt\dbt_project.yml: The system cannot find the file specified. (os error 2): The system cannot find the file specified. (os error 2)
+14:40:29.431150 [info ]: 
+==================== Execution Summary =====================
+Finished 'build' with 1 error [761ms]
