@@ -67,3 +67,18 @@ models:
       - name: line_item_count
         tests:
           - not_null
+
+  - name: supplier_performance
+    description: One row per supplier with total orders, total net revenue, and average discount across its line items.
+    columns:
+      - name: supplier_key
+        description: Primary key.
+        tests:
+          - not_null
+          - unique
+      - name: supplier_name
+        tests:
+          - not_null
+      - name: total_orders
+        tests:
+          - not_null
